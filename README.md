@@ -1,2 +1,2 @@
 # C_projects_throughout_TUES
-All my developed C/programs throughout my studies in TUES
+I've developed a bunch of C programs, while studing in Tues. Here i've gathered some of them.
